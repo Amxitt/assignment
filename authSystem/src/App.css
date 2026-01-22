@@ -1,0 +1,25 @@
+.appbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border: 1px solid gray;
+    margin-top: 5px;
+    align-items: center;
+}
+
+
+.Login{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid black;
+  margin: 100px;
+  border-radius: 10px;
+  
+
+}
+.input{
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+}
