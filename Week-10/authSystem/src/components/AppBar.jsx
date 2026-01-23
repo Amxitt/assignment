@@ -1,15 +1,16 @@
-import React, { useState } from 'react'
 
-const AppBar = ({status}, {Logout}) => {
+
+const AppBar = ({ status, onLogout }) => {
   return (
-    <div className = "appbar">
-      <div>{status}</div>
-      <div style={{display: "flex", gap: 12}}>
-        <button onClick={Logout} style={{width: 100, backgroundColor: "#E5E7EB", color: "#111827"}}>Log out</button>
-        <button style={{width: 100, backgroundColor: "#2563EB", color: "FFFFFF"}}>Dashboard info</button>
+    <div className="appbar">
+      <div>Auth System Demo</div>
+
+      <div className="appbar-right">
+        <div>{status}</div>
+        <button onClick={onLogout}>Log out</button>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default AppBar
+export default AppBar;
